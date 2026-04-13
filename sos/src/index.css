@@ -1,0 +1,15 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* ❌ REMOVE FLEX FROM BODY */
+body {
+  min-height: 100vh;
+}
